@@ -11,6 +11,7 @@
 ### Septiembre
   * [La mina de litio de Cáceres presentará el proyecto y solicitud de explotación antes de final de año](https://www.eldiario.es/extremadura/caceres/mina-litio-caceres-presentara-proyecto-solicitud-explotacion-final-ano_1_10551901.html)
   * [La empresa de la mina de Cáceres asegura que podrá  aprovechar hasta el 90%](https://www.hoy.es/caceres/empresa-mina-caceres-asegura-podra-aprovechar-litio-20230907115255-nt.html?ref=https%3A%2F%2Fwww.google.com%2F)
+  * [La planta de litio de Cáceres incorporará un sistema de procesado único en el mundo](https://www.elperiodicoextremadura.com/caceres-local/2023/09/21/planta-litio-caceres-incorporara-mejora-sistema-mina-92298438.html)
 
 ### Julio
   * [pv magazine - Anuncian en la mina de litio de Cáceres una planta solar de 350 MW y otra de hidrógeno](https://www.pv-magazine.es/2023/07/28/anuncian-en-la-mina-de-litio-de-caceres-una-planta-solar-de-350-mw-y-otra-de-hidrogeno/)
