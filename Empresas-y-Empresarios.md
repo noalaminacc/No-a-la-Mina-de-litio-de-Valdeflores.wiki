@@ -4,7 +4,7 @@
   Directivos:
   *  [BYASS ADRIAN (Administrador Único)](https://www.infoempresa.com/es-es/es/directivo/byass-adrian)
   *  [JIMENEZ SERRANO RAMON (142 cargos en 102 empresas)]()
-  *  [VALLS SANTOS DAVID (7 cargos en 4 empresas)]()
+  *  [VALLS SANTOS DAVID (7 cargos en 4 empresas)](https://www.infoempresa.com/es-es/es/directivo/valls-santos-david)
   *  [SANTOS CORRAL ANTONIO (Apoderado)]()
 
 Socio Unico:
@@ -20,8 +20,16 @@ Socio Unico:
 ## 3. [MORILLE MINING SL- Polígono Industrial Montalvo II, Calle Lagunas de Villafáfila, 23, 37008 Salamanca, Salamanca](https://www.infoempresa.com/es-es/es/empresa/morille-mining-sl)
   Directivos:
   *  [BYASS ADRIAN (Administrador Único)](https://www.infoempresa.com/es-es/es/directivo/byass-adrian)
-  *  [JIMENEZ SERRANO RAMON (142 cargos en 102 empresas)]()
   *  [SANTOS CORRAL ANTONIO (Apoderado)]()
+
+Socio Unico:
+  *  [CASTILLA MINING SL](https://www.infoempresa.com/es-es/es/empresa/castilla-mining-sl)
+
+## 4. [EXTREMADURA MINING SL- Av. de Mirat, 20, 37005 Salamanca](https://www.infoempresa.com/es-es/es/empresa/extremadura-mining-sl)
+  Directivos:
+  *  [BYASS ADRIAN (Administrador Único)](https://www.infoempresa.com/es-es/es/directivo/byass-adrian)
+  *  [SANTOS CORRAL ANTONIO (Apoderado)]()
+  *  [VALLS SANTOS DAVID (Apoderado)(7 cargos en 4 empresas)](https://www.infoempresa.com/es-es/es/directivo/valls-santos-david)
 
 Socio Unico:
   *  [CASTILLA MINING SL](https://www.infoempresa.com/es-es/es/empresa/castilla-mining-sl)
