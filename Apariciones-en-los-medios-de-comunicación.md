@@ -8,11 +8,20 @@
   * [SALVEMOS LA MONTAÑA CONVOCA UNA CADENA HUMANA CONTRA LA MINA DE LITIO PARA RODEAR EL AYUNTAMIENTO DE CÁCERES EL DÍA 16](https://www.que.es/2023/11/28/salvemos-montana-mina-litio/)
   * [Elsalto - ¿Qué oculta el informe sobre la mina de litio de Valdeflores?](https://www.elsaltodiario.com/mineria/oculta-informe-mina-litio-valdeflores)
 
+### Septiembre
+  * [La mina de litio de Cáceres presentará el proyecto y solicitud de explotación antes de final de año](https://www.eldiario.es/extremadura/caceres/mina-litio-caceres-presentara-proyecto-solicitud-explotacion-final-ano_1_10551901.html)
+  * [La empresa de la mina de Cáceres asegura que podrá  aprovechar hasta el 90%](https://www.hoy.es/caceres/empresa-mina-caceres-asegura-podra-aprovechar-litio-20230907115255-nt.html?ref=https%3A%2F%2Fwww.google.com%2F)
+
 ### Julio
+  * [pv magazine - Anuncian en la mina de litio de Cáceres una planta solar de 350 MW y otra de hidrógeno](https://www.pv-magazine.es/2023/07/28/anuncian-en-la-mina-de-litio-de-caceres-una-planta-solar-de-350-mw-y-otra-de-hidrogeno/)
   * [Eldiario - La empresa de la mina de litio de Cáceres arrienda por 2,1 millones un tercio del terreno que ocuparía la explotación](https://www.eldiario.es/extremadura/economia/empresa-mina-litio-caceres-arrienda-2-1-millones-tercio-terreno-ocuparia-explotacion_1_10390433.html)
 
-###Abril
+### Abril
   * [El Pais- Polemica por una mina de litio en Cáceres](https://elpais.com/clima-y-medio-ambiente/2023-04-12/polemica-por-una-mina-de-litio-de-caceres-soterrar-la-explotacion-para-esquivar-el-rechazo.html?rel=buscador_noticias)
+
+### Marzo
+  * [El Periodico - La opción de poner la planta y la boca de la mina junto a la Ex-206 cobra fuerza](https://www.elperiodicoextremadura.com/caceres-local/2023/03/30/mina-litio-caceres-opcion-poner-planta-boca-85362577.html)
+
 
 ## 2022
 
