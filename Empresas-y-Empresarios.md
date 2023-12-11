@@ -29,11 +29,12 @@ Socio Unico:
 
 ## 4. [TECNOLOGIA EXTREMEÑA DEL LITIO SL- Calle Fuencarral 93 3 IZ. 28004, Madrid (Madrid)]()
   Directivos:
-  *  [BYASS ADRIAN (Administrador Único)](https://www.infoempresa.com/es-es/es/directivo/byass-adrian)
+  *  [JIMENEZ SERRANO RAMON (142 cargos en 102 empresas)]()
+  *  [VALLS SANTOS DAVID (7 cargos en 4 empresas)](https://www.infoempresa.com/es-es/es/directivo/valls-santos-david)
   *  [SANTOS CORRAL ANTONIO (Apoderado)]()
 
 Socio Unico:
-  *  [SAOPSE MINERIA SL](https://www.infoempresa.com/es-es/es/empresa/saopse-mineria-sl)
+  *  [SAOPSE MINERIA SL(Valoriza Minería SL Anteriormente](https://www.infoempresa.com/es-es/es/empresa/saopse-mineria-sl)
 
 ## XXX. [EXTREMADURA MINING SL- Av. de Mirat, 20, 37005 Salamanca](https://www.infoempresa.com/es-es/es/empresa/extremadura-mining-sl)
   Directivos:
