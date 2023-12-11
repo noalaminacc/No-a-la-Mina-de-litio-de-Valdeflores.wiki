@@ -31,7 +31,6 @@ Socio Unico:
   Directivos:
   *  [JIMENEZ SERRANO RAMON (142 cargos en 102 empresas)]()
   *  [VALLS SANTOS DAVID (7 cargos en 4 empresas)](https://www.infoempresa.com/es-es/es/directivo/valls-santos-david)
-  *  [SANTOS CORRAL ANTONIO (Apoderado)]()
 
 Socio Unico:
   *  [SAOPSE MINERIA SL(Valoriza Minería SL Anteriormente)](https://www.infoempresa.com/es-es/es/empresa/saopse-mineria-sl)
