@@ -7,6 +7,7 @@
 ### Noviembre
   * [SALVEMOS LA MONTAÑA CONVOCA UNA CADENA HUMANA CONTRA LA MINA DE LITIO PARA RODEAR EL AYUNTAMIENTO DE CÁCERES EL DÍA 16](https://www.que.es/2023/11/28/salvemos-montana-mina-litio/)
   * [Elsalto - ¿Qué oculta el informe sobre la mina de litio de Valdeflores?](https://www.elsaltodiario.com/mineria/oculta-informe-mina-litio-valdeflores)
+  * [Extremadura New Energies "redobla" la apuesta y eleva la inversión en la mina de litio en Cáceres hasta los 1.430 millones de euros](https://www.ondacero.es/emisoras/extremadura/noticias/extremadura-new-energies-redobla-apuesta-eleva-inversion-mina-litio-caceres-1430-millones-euros_20231110654da98232499c00011263d9.html)
 
 ### Septiembre
   * [La mina de litio de Cáceres presentará el proyecto y solicitud de explotación antes de final de año](https://www.eldiario.es/extremadura/caceres/mina-litio-caceres-presentara-proyecto-solicitud-explotacion-final-ano_1_10551901.html)
@@ -16,6 +17,7 @@
 ### Julio
   * [pv magazine - Anuncian en la mina de litio de Cáceres una planta solar de 350 MW y otra de hidrógeno](https://www.pv-magazine.es/2023/07/28/anuncian-en-la-mina-de-litio-de-caceres-una-planta-solar-de-350-mw-y-otra-de-hidrogeno/)
   * [Eldiario - La empresa de la mina de litio de Cáceres arrienda por 2,1 millones un tercio del terreno que ocuparía la explotación](https://www.eldiario.es/extremadura/economia/empresa-mina-litio-caceres-arrienda-2-1-millones-tercio-terreno-ocuparia-explotacion_1_10390433.html)
+  * [Canal Extremadura - La promotora de la mina en Cáceres recurre la negación a los permisos de sondeo al Supremo](https://www.canalextremadura.es/noticias/caceres/la-promotora-de-la-mina-en-caceres-recurre-la-negacion-a-los-permisos-de-sondeo-al)
 
 ### Abril
   * [El Pais- Polemica por una mina de litio en Cáceres](https://elpais.com/clima-y-medio-ambiente/2023-04-12/polemica-por-una-mina-de-litio-de-caceres-soterrar-la-explotacion-para-esquivar-el-rechazo.html?rel=buscador_noticias)
