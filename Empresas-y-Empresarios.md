@@ -34,7 +34,7 @@ Socio Unico:
   *  [SANTOS CORRAL ANTONIO (Apoderado)]()
 
 Socio Unico:
-  *  [SAOPSE MINERIA SL(Valoriza Minería SL Anteriormente](https://www.infoempresa.com/es-es/es/empresa/saopse-mineria-sl)
+  *  [SAOPSE MINERIA SL(Valoriza Minería SL Anteriormente)](https://www.infoempresa.com/es-es/es/empresa/saopse-mineria-sl)
 
 ## XXX. [EXTREMADURA MINING SL- Av. de Mirat, 20, 37005 Salamanca](https://www.infoempresa.com/es-es/es/empresa/extremadura-mining-sl)
   Directivos:
