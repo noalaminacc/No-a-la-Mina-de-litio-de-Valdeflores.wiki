@@ -12,7 +12,8 @@
   * [Cope - El proyecto de la mina de litio sería compatible en Cáceres según la profundidad](https://www.cope.es/emisoras/extremadura/caceres-provincia/caceres/noticias/proyecto-mina-litio-seria-compatible-caceres-segun-profundidad-20231114_3000983)
   * [Extremadura New Energies "redobla" la apuesta y eleva la inversión en la mina de litio en Cáceres hasta los 1.430 millones de euros](https://www.ondacero.es/emisoras/extremadura/noticias/extremadura-new-energies-redobla-apuesta-eleva-inversion-mina-litio-caceres-1430-millones-euros_20231110654da98232499c00011263d9.html)
   * [vozpopuli - La mayor mina de litio de España recibe 18 millones del Gobierno y está preparada para su puesta en marcha](https://www.vozpopuli.com/economia_y_finanzas/mina-litio-18-millones.html)
-  *[Diario de Sevilla - El alcalde de Cáceres reitera que serán los informes técnicos los que determinen la viabilidad de la mina de litio](https://www.diariodesevilla.es/andalucia/Caceres-informes-tecnicos-determinen-viabilidad_0_1848415968.html)
+  * [Diario de Sevilla - El alcalde de Cáceres reitera que serán los informes técnicos los que determinen la viabilidad de la mina de litio](https://www.diariodesevilla.es/andalucia/Caceres-informes-tecnicos-determinen-viabilidad_0_1848415968.html)
+  * [ElConfidencia- La fiebre del litio en la frontera con Galicia que provocó la caída de António Costa](https://www.elconfidencial.com/espana/galicia/2023-11-08/litio-frontera-galicia-portugal-antonio-costa-dimision_3769910/)
 
 ### Septiembre
   * [La mina de litio de Cáceres presentará el proyecto y solicitud de explotación antes de final de año](https://www.eldiario.es/extremadura/caceres/mina-litio-caceres-presentara-proyecto-solicitud-explotacion-final-ano_1_10551901.html)
@@ -35,6 +36,9 @@
 ### Febrero
   * [La Marea - La empresa minera de Cáceres retuerce la opinión pública a golpe de talonario](https://www.lamarea.com/2023/02/01/caceres-litio-empresa-retuerce-opinion-publica-a-golpe-de-talonario/)
   * [propronews - La ciudades patrimonio de la humanidad como Cáceres demandan una protección excepcional](https://www.propronews.es/patrimonio-caceres/)
+
+### Enero
+  * [El Periodico - Abascal pide en el Congreso explotar la mina de litio en Cáceres](https://www.elperiodicoextremadura.com/videos/caceres-local/2023/01/24/video-abascal-pide-congreso-explotar-81883832.html)
 
 ## 2020
   * [20minutos - Corpham se presenta como "alternativa sostenible" a los proyectos mineros industriales de Valdeflores y Cañaveral](https://www.20minutos.es/noticia/4366299/0/corpham-se-presenta-como-alternativa-sostenible-a-los-proyectos-mineros-industriales-de-valdeflores-y-canaveral/)
