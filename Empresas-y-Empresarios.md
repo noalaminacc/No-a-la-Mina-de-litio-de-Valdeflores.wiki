@@ -27,6 +27,13 @@ Socio Unico:
 Socio Unico:
   *  [CASTILLA MINING SL](https://www.infoempresa.com/es-es/es/empresa/castilla-mining-sl)
 
+## 4. [TECNOLOGIA EXTREMEÑA DEL LITIO SL- Calle Fuencarral 93 3 IZ. 28004, Madrid (Madrid)]()
+  Directivos:
+  *  [BYASS ADRIAN (Administrador Único)](https://www.infoempresa.com/es-es/es/directivo/byass-adrian)
+  *  [SANTOS CORRAL ANTONIO (Apoderado)]()
+
+Socio Unico:
+  *  [CASTILLA MINING SL](https://www.infoempresa.com/es-es/es/empresa/castilla-mining-sl)
 
 ## XXX. [EXTREMADURA MINING SL- Av. de Mirat, 20, 37005 Salamanca](https://www.infoempresa.com/es-es/es/empresa/extremadura-mining-sl)
   Directivos:
