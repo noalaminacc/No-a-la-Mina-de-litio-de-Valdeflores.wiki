@@ -5,3 +5,10 @@
 
 ### Noviembre
   * [Elsalto - ¿Qué oculta el informe sobre la mina de litio de Valdeflores?](https://www.elsaltodiario.com/mineria/oculta-informe-mina-litio-valdeflores)
+
+## 2022
+
+## 2021
+
+## 2020
+  * [20minutos - Corpham se presenta como "alternativa sostenible" a los proyectos mineros industriales de Valdeflores y Cañaveral](https://www.20minutos.es/noticia/4366299/0/corpham-se-presenta-como-alternativa-sostenible-a-los-proyectos-mineros-industriales-de-valdeflores-y-canaveral/)
