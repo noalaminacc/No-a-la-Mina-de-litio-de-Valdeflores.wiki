@@ -2,6 +2,7 @@
 
 ## 1. [Castilla Mining - AVDA DE ESPAÑA 18 2 A (CACERES)](https://www.infoempresa.com/es-es/es/empresa/castilla-mining-sl)
   Directivos:
+  *  [BYASS ADRIAN (Administrador Único)](https://www.infoempresa.com/es-es/es/directivo/byass-adrian)
   *  [JIMENEZ SERRANO RAMON (142 cargos en 102 empresas)]()
   *  [VALLS SANTOS DAVID (7 cargos en 4 empresas)]()
   *  [SANTOS CORRAL ANTONIO (Apoderado)]()
@@ -15,4 +16,12 @@ Socio Unico:
   *  [VALLS SANTOS DAVID (7 cargos en 4 empresas)]()
   
 Socio Unico:
-  *  [TONSLEY MINING PTY LTD]()
+
+## 3. [MORILLE MINING SL- Polígono Industrial Montalvo II, Calle Lagunas de Villafáfila, 23, 37008 Salamanca, Salamanca](https://www.infoempresa.com/es-es/es/empresa/morille-mining-sl)
+  Directivos:
+  *  [BYASS ADRIAN (Administrador Único)](https://www.infoempresa.com/es-es/es/directivo/byass-adrian)
+  *  [JIMENEZ SERRANO RAMON (142 cargos en 102 empresas)]()
+  *  [SANTOS CORRAL ANTONIO (Apoderado)]()
+
+Socio Unico:
+  *  [CASTILLA MINING SL](https://www.infoempresa.com/es-es/es/empresa/castilla-mining-sl)
