@@ -42,3 +42,4 @@ Socio Unico:
 
 Socio Unico:
   *  [TONSLEY MINING PTY LTD]()
+  *  [Articulo Mina Valdflores 2019](https://digitalextremadura.com/si-el-pueblo-no-se-preocupa-e-investiga-no-se-entera-de-las-amenazas-que-se-tramitan-en-el-departamento-de-minas/)
