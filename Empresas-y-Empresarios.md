@@ -2,7 +2,7 @@
 
 ## 1. [Castilla Mining - AVDA DE ESPAÑA 18 2 A (CACERES)](https://www.infoempresa.com/es-es/es/empresa/castilla-mining-sl)
   Directivos:
-  *  [BYASS ADRIAN (Administrador Único)](https://www.infoempresa.com/es-es/es/directivo/byass-adrian)
+  *  [BYASS ADRIAN (Administrador Único)](https://www.businessnews.com.au/Person/Adrian-Byass)
   *  [JIMENEZ SERRANO RAMON (142 cargos en 102 empresas)]()
   *  [VALLS SANTOS DAVID (7 cargos en 4 empresas)](https://www.infoempresa.com/es-es/es/directivo/valls-santos-david)
   *  [SANTOS CORRAL ANTONIO (Apoderado)]()
