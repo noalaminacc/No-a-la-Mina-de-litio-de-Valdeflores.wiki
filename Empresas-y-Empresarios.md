@@ -41,7 +41,7 @@ Socio Unico:
 ## 5. [INFINITY LITHIUM ]()
   Directivos:
   *  [JIMENEZ SERRANO RAMON (142 cargos en 102 empresas)]()
-  *  [VALLS SANTOS DAVID (7 cargos en 4 empresas)](https://www.infoempresa.com/es-es/es/directivo/valls-santos-david)
+ 
 
 Cotizan 
 
