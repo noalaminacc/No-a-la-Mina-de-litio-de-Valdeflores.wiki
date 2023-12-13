@@ -38,6 +38,7 @@ Socio Unico:
   *  [SAOPSE MINERIA SL(Valoriza Minería SL Anteriormente)](https://www.infoempresa.com/es-es/es/empresa/saopse-mineria-sl)
 
 ## 5.[Infinity lithium](https://www.infinitylithium.com/financial-report/)
+### [Financials Tradingview](https://www.tradingview.com/symbols/ASX-INF/financials-overview/)
   Directivos:
   *  [Parkin Ryan Xavier(Administrador Único)](https://librebor.me/borme/empresa/extremadura-new-energies/)  
   *  [BYASS ADRIAN (Administrador Único)](https://www.infoempresa.com/es-es/es/directivo/byass-adrian)
