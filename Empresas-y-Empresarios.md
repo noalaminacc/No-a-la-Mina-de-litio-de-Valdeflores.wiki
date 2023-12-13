@@ -5,7 +5,7 @@
 ## 1. [Castilla Mining - AVDA DE ESPAÑA 18 2 A (CACERES)](https://www.infoempresa.com/es-es/es/empresa/castilla-mining-sl)
   Directivos:
   *  [BYASS ADRIAN (Administrador Único)](https://www.businessnews.com.au/Person/Adrian-Byass)
-  *  [JIMENEZ SERRANO RAMON (142 cargos en 102 empresas)]()
+  *  [JIMENEZ SERRANO RAMON (142 cargos en 102 empresas)](https://github.com/noalaminacc/No-a-la-Mina-de-litio-de-Valdeflores/wiki/JIMENEZ-SERRANO-RAMON-(142-cargos-en-102-empresas))
   *  [VALLS SANTOS DAVID (7 cargos en 4 empresas)](https://www.infoempresa.com/es-es/es/directivo/valls-santos-david)
   *  [SANTOS CORRAL ANTONIO (Apoderado)]()
 
@@ -15,7 +15,7 @@ Socio Unico:
 ## 2. [EXTREMADURA NEW ENERGIES SL (EXTREMADURA MINING SL Anteriormente)- AVDA DE ESPAÑA 18 2 A (CACERES)](https://www.infoempresa.com/es-es/es/empresa/extremadura-new-energies-sl)
   Directivos:
   *  [Parkin Ryan Xavier(Administrador Único)](https://librebor.me/borme/empresa/extremadura-new-energies/)
-  *  [JIMENEZ SERRANO RAMON (142 cargos en 102 empresas)]()
+  *  [JIMENEZ SERRANO RAMON (142 cargos en 102 empresas)](https://github.com/noalaminacc/No-a-la-Mina-de-litio-de-Valdeflores/wiki/JIMENEZ-SERRANO-RAMON-(142-cargos-en-102-empresas))
   *  [VALLS SANTOS DAVID (7 cargos en 4 empresas)]()
 
 Socio Unico:
@@ -31,7 +31,7 @@ Socio Unico:
 
 ## 4. [TECNOLOGIA EXTREMEÑA DEL LITIO SL- Calle Fuencarral 93 3 IZ. 28004, Madrid (Madrid)]()
   Directivos:
-  *  [JIMENEZ SERRANO RAMON (142 cargos en 102 empresas)]()
+  *  [JIMENEZ SERRANO RAMON (142 cargos en 102 empresas)](https://github.com/noalaminacc/No-a-la-Mina-de-litio-de-Valdeflores/wiki/JIMENEZ-SERRANO-RAMON-(142-cargos-en-102-empresas))
   *  [VALLS SANTOS DAVID (7 cargos en 4 empresas)](https://www.infoempresa.com/es-es/es/directivo/valls-santos-david)
 
 Socio Unico:
