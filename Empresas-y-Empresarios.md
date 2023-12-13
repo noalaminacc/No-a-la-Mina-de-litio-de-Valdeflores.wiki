@@ -47,6 +47,9 @@ Socio Unico:
   *  [SAOPSE MINERIA SL(Valoriza Minería SL Anteriormente)](https://www.infoempresa.com/es-es/es/empresa/saopse-mineria-sl)
 
 
-## SALARIOS DEL PERSONAL DE INFINTY LITHIUM
+## SALARIOS DEL PERSONAL DE INFINTY LITHIUM Y OPCIONES SOBRE ACCIONES
+
 ![image](https://github.com/noalaminacc/No-a-la-Mina-de-litio-de-Valdeflores/assets/153516570/27fbfd1f-39c0-44c9-8a33-1f89bad2cdd0)
+#Un director que cobra más que el CEO
+![image](https://github.com/noalaminacc/No-a-la-Mina-de-litio-de-Valdeflores/assets/153516570/e1bd2ad4-60a2-470e-bc0d-4bf78e890d97)
 
