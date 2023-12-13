@@ -44,4 +44,4 @@
   * [20minutos - Corpham se presenta como "alternativa sostenible" a los proyectos mineros industriales de Valdeflores y Cañaveral](https://www.20minutos.es/noticia/4366299/0/corpham-se-presenta-como-alternativa-sostenible-a-los-proyectos-mineros-industriales-de-valdeflores-y-canaveral/)
 
 ## 2019
- *  [Si el pueblo no se preocupa e investiga, no se entera de las amenazas que se tramitan en el departamento de Minas](https://digitalextremadura.com/si-el-pueblo-no-se-preocupa-e-investiga-no-se-entera-de-las-amenazas-que-se-tramitan-en-el-departamento-de-minas/)
+ *  [Digitalextremadura - Si el pueblo no se preocupa e investiga, no se entera de las amenazas que se tramitan en el departamento de Minas](https://digitalextremadura.com/si-el-pueblo-no-se-preocupa-e-investiga-no-se-entera-de-las-amenazas-que-se-tramitan-en-el-departamento-de-minas/)
