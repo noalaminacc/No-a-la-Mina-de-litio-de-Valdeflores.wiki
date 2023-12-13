@@ -1,4 +1,5 @@
 ## Empresas y Empresarios detrás del proyecto
+![Diagrama_Personas_Empresas drawio](https://github.com/noalaminacc/No-a-la-Mina-de-litio-de-Valdeflores/assets/153516570/b9c7fd41-2df7-4b38-970b-00bf55ca8025)
 
 ## 1. [Castilla Mining - AVDA DE ESPAÑA 18 2 A (CACERES)](https://www.infoempresa.com/es-es/es/empresa/castilla-mining-sl)
   Directivos:
@@ -35,11 +36,9 @@ Socio Unico:
 Socio Unico:
   *  [SAOPSE MINERIA SL(Valoriza Minería SL Anteriormente)](https://www.infoempresa.com/es-es/es/empresa/saopse-mineria-sl)
 
-## XXX. [EXTREMADURA MINING SL- Av. de Mirat, 20, 37005 Salamanca](https://www.infoempresa.com/es-es/es/empresa/extremadura-mining-sl)
+### [Infinity lithium]
   Directivos:
+  *  [Parkin Ryan Xavier(Administrador Único)](https://librebor.me/borme/empresa/extremadura-new-energies/)  
   *  [BYASS ADRIAN (Administrador Único)](https://www.infoempresa.com/es-es/es/directivo/byass-adrian)
-  *  [VALLS SANTOS DAVID (Apoderado)(7 cargos en 4 empresas)](https://www.infoempresa.com/es-es/es/directivo/valls-santos-david)
+  *  [JIMENEZ SERRANO RAMON (142 cargos en 102 empresas)]()
 
-Socio Unico:
-  *  [TONSLEY MINING PTY LTD]()
-  *  [Articulo Mina Valdflores 2019](https://digitalextremadura.com/si-el-pueblo-no-se-preocupa-e-investiga-no-se-entera-de-las-amenazas-que-se-tramitan-en-el-departamento-de-minas/)
