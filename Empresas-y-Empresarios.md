@@ -1,5 +1,6 @@
 ## Empresas y Empresarios detrás del proyecto
-![Diagrama_Personas_Empresas drawio](https://github.com/noalaminacc/No-a-la-Mina-de-litio-de-Valdeflores/assets/153516570/b9c7fd41-2df7-4b38-970b-00bf55ca8025)
+![Diagrama_Personas_Empresas](https://github.com/noalaminacc/No-a-la-Mina-de-litio-de-Valdeflores/assets/153516570/107af4c0-23b9-4572-9817-caf0d6b28be2)
+
 
 ## 1. [Castilla Mining - AVDA DE ESPAÑA 18 2 A (CACERES)](https://www.infoempresa.com/es-es/es/empresa/castilla-mining-sl)
   Directivos:
