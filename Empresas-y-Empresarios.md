@@ -36,9 +36,10 @@ Socio Unico:
 Socio Unico:
   *  [SAOPSE MINERIA SL(Valoriza Minería SL Anteriormente)](https://www.infoempresa.com/es-es/es/empresa/saopse-mineria-sl)
 
-## [Infinity lithium]
+## 5.[Infinity lithium](https://www.infinitylithium.com/financial-report/)
   Directivos:
   *  [Parkin Ryan Xavier(Administrador Único)](https://librebor.me/borme/empresa/extremadura-new-energies/)  
   *  [BYASS ADRIAN (Administrador Único)](https://www.infoempresa.com/es-es/es/directivo/byass-adrian)
   *  [JIMENEZ SERRANO RAMON (142 cargos en 102 empresas)]()
 
+[ANNUAL REPORT INFINTY LITHIUM.pdf](https://github.com/noalaminacc/No-a-la-Mina-de-litio-de-Valdeflores/files/13655202/ANNUAL.REPORT.INFINTY.LITHIUM.pdf)
